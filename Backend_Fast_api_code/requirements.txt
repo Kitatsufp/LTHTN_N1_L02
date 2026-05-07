@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib
+bcrypt<4.0
+python-jose
+python-multipart
+psycopg2
+python-dotenv
